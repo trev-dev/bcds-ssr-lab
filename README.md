@@ -13,14 +13,26 @@ points at `style.css` or an empty file.
 
 ## Setup
 
-```sh
-# In packages/react-components
-npm run build && npm pack --pack-destination /tmp/opencode
+The design system is installed from a packed build committed in `vendor/`, so a fresh clone
+works with:
 
-# Here
-npm i /tmp/opencode/bcgov-design-system-react-components-0.9.1.tgz
+```sh
+npm ci
 npm run build:all
 ```
+
+To test a newer local build of the library, replace the tarball and reinstall:
+
+```sh
+# In packages/react-components
+npm run build && npm pack --pack-destination /tmp/opencode/bcds-ssr-lab/vendor
+
+# Here (npm caches file: tarballs by integrity, so force a fresh install)
+npm i ./vendor/bcgov-design-system-react-components-0.9.1.tgz
+npm run build:all
+```
+
+If the version number changes, update the file name in `package.json` and remove the old tarball.
 
 ## Human testing
 

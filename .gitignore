@@ -17,8 +17,9 @@ e2e/screenshots/
 test-results/
 playwright-report/
 
-# Locally packed design system builds
+# Packed builds, except the design system build the app installs from vendor/
 *.tgz
+!vendor/*.tgz
 
 # Logs
 *.log

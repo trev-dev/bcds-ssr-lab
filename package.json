@@ -13,7 +13,7 @@
   },
   "dependencies": {
     "@bcgov/bc-sans": "^2.1.2",
-    "@bcgov/design-system-react-components": "file:../bcgov-design-system-react-components-0.9.1.tgz",
+    "@bcgov/design-system-react-components": "file:vendor/bcgov-design-system-react-components-0.9.1.tgz",
     "@internationalized/date": "^3.12.4",
     "next": "^16.5.0",
     "react": "^19.3.1",
